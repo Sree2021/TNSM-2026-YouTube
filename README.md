@@ -6,7 +6,7 @@ IEEE Transactions on Network and Service Management
 
 DoQ Adoption: https://github.com/Veronika-Kitsul/doq-adoption
 
-Analysis: https://github.com/Sree2021/YouTube_Measurements
+YouTube Measurements: https://github.com/Sree2021/YouTube_Measurements
 
 ### Contact
 
